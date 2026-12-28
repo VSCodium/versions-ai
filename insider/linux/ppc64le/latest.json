@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/VSCodium/vscodium-ai-insiders/releases/download/1.143.18663-insider/VSCodium AI-linux-ppc64le-1.143.18663-insider.tar.gz",
-  "name": "1.143.18663-insider",
-  "version": "78cc417bfa57416b35e9fbcd433763bd406f777f",
-  "productVersion": "1.143.18663.0-insider",
-  "hash": "78f1c5133a273c4c36cf0bdc9b5f4608867c500f",
-  "timestamp": "1798338745521",
-  "sha256hash": "8e129a22542ef436fa2acea38fbb57fc7b593ace9609583255e8bf36ecf03a54"
+  "url": "https://github.com/VSCodium/vscodium-ai-insiders/releases/download/1.143.18696-insider/VSCodium-AI-linux-ppc64le-1.143.18696-insider.tar.gz",
+  "name": "1.143.18696-insider",
+  "version": "c145b686007aa1eef718bd0dee37691728a5bb8e",
+  "productVersion": "1.143.18696.0-insider",
+  "hash": "1e2007d653483a7ab1fc65ebd16fe6212fb1b719",
+  "timestamp": "1798454355149",
+  "sha256hash": "baef7618d30b0ab06caaa366a50948ea44aeb1f69558e6a43eceff02e02d85ef"
 }
